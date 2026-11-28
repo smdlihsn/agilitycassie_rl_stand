@@ -1,0 +1,5 @@
+git init
+printf "build/\ninstall/\nlog/\n" > .gitignore
+git add .
+git commit -m "Working: sim + SLAM + saved map + Nav2"
+git tag working-nav2
