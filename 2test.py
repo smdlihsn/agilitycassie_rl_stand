@@ -6,7 +6,7 @@ from LONGTERMcassie_stand_env import CassieStandEnv
 # enable_pushes=False so your own Ctrl+drag perturbations in the viewer
 # aren't competing with a scripted push on the same body.
 raw_env = DummyVecEnv(
-    [lambda: CassieStandEnv(render_mode="human", enable_pushes=True, difficulty=0.1)]
+    [lambda: CassieStandEnv(render_mode="human", enable_pushes=True, difficulty=0.0)]
 )
 env = VecNormalize.load("vec_normalize_robust_2026-11-27_14-27-22.pkl", raw_env)
 env.training = False
