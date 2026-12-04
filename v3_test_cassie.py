@@ -1,7 +1,7 @@
 import time
 from stable_baselines3 import PPO
 from stable_baselines3.common.vec_env import DummyVecEnv, VecNormalize
-from MOREFINETUNINGcassie_stand_env import CassieStandEnv
+from v3_cassie_stand_env import CassieStandEnv
 
 # enable_pushes=False so your own Ctrl+drag perturbations in the viewer
 # aren't competing with a scripted push on the same body.
@@ -15,11 +15,11 @@ raw_env = DummyVecEnv(
         )
     ]
 )
-env = VecNormalize.load("models_2026-11-28_22-46-24/cassie_ckpt_vecnormalize_18027008_steps.pkl", raw_env)
+env = VecNormalize.load("models_2026-11-28_22-46-24/best_vecnormalize.pkl", raw_env)
 env.training = False
 env.norm_reward = False
 
-model = PPO.load("models_2026-11-28_22-46-24/cassie_ckpt_18027008_steps.zip", device="cpu")
+model = PPO.load("models_2026-11-28_22-46-24/best_model.zip", device="cpu")
 
 obs = env.reset()
 print("Running. Ctrl+drag a body in the viewer to perturb it. Ctrl+C resets the pose.")

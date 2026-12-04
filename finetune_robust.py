@@ -4,7 +4,7 @@ from stable_baselines3 import PPO
 from stable_baselines3.common.env_util import make_vec_env
 from stable_baselines3.common.vec_env import SubprocVecEnv, DummyVecEnv, VecNormalize, sync_envs_normalization
 from stable_baselines3.common.callbacks import BaseCallback, CallbackList, CheckpointCallback, EvalCallback
-from MOREFINETUNINGcassie_stand_env import CassieStandEnv
+from v3_cassie_stand_env import CassieStandEnv
 
 # --- point these at your current push-robust checkpoint ---
 PREV_MODEL = "cassie_robust_ppo_2026-11-27_14-27-22.zip"

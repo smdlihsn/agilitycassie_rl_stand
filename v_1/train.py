@@ -1,7 +1,7 @@
 from stable_baselines3 import PPO
 from stable_baselines3.common.env_util import make_vec_env
 from stable_baselines3.common.vec_env import SubprocVecEnv, VecNormalize
-from cassie_stand_env import CassieStandEnv
+from v_1.oldcassie_stand_env import CassieStandEnv
 import os
 import time
 

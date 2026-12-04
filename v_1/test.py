@@ -1,7 +1,7 @@
 import time
 from stable_baselines3 import PPO
 from stable_baselines3.common.vec_env import DummyVecEnv, VecNormalize
-from cassie_stand_env import CassieStandEnv
+from v_1.oldcassie_stand_env import CassieStandEnv
 
 raw_env = DummyVecEnv([lambda: CassieStandEnv(render_mode="human")])
 env = VecNormalize.load("vec_normalize_2026-11-27_12-27-12.pkl", raw_env)
